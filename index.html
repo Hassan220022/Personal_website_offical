@@ -1,23 +1,304 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8" />
-  <link rel="icon" type="image/jpeg" href="/images/profile.jpg" />
-  <link rel="manifest" href="/manifest.json" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#000000" />
-  <meta name="description" content="Personal website and portfolio of Mikawi Sherif." />
-  <meta name="robots" content="index,follow" />
-  <meta property="og:title" content="Mikawi Sherif — Portfolio" />
-  <meta property="og:description" content="Personal website and portfolio of Mikawi Sherif." />
+  <title>Mikawi — Computer Engineer · AI & Full-Stack</title>
+  <meta name="description" content="Portfolio of Mikawi (Hassan Sherif) — Computer Engineering graduate from AASTMT. Building secure AI systems, full-stack products, and automation tools from Egypt." />
+  <meta name="theme-color" content="#0a0a0b" />
+  <meta property="og:title" content="Mikawi — Portfolio" />
+  <meta property="og:description" content="Computer Engineering · AI Security & Full-Stack from Egypt." />
   <meta property="og:type" content="website" />
-  <title>Mikawi Sherif — Portfolio</title>
+  <link rel="icon" type="image/jpeg" href="./images/profile.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
 </head>
-
 <body>
-  <div id="root"></div>
-  <script type="module" src="/src/main.tsx"></script>
-</body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
+  <header class="site-header" id="top">
+    <div class="shell header-inner">
+      <a class="logo" href="#top" aria-label="Mikawi home">
+        <span class="logo-mark">M</span>
+        <span class="logo-text">Mikawi</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+      <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#journey">Journey</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero shell">
+      <div class="hero-copy">
+        <p class="eyebrow">Cairo · Computer Engineering · AASTMT ’24</p>
+        <h1>
+          I build systems that<br />
+          <em>actually ship.</em>
+        </h1>
+        <p class="lede">
+          AI security, full-stack products, and automation tools —
+          from messy operational problems to working software.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#work">See selected work</a>
+          <a class="btn btn-ghost" href="mailto:hassansherif122202@gmail.com">Email me</a>
+        </div>
+        <div class="hero-meta">
+          <a href="https://github.com/Hassan220022" target="_blank" rel="noopener">GitHub</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://www.linkedin.com/in/mikawi" target="_blank" rel="noopener">LinkedIn</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://www.instagram.com/hassan_sherif____/" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+      <aside class="hero-aside">
+        <div class="portrait">
+          <img src="./images/profile.jpg" alt="Portrait of Mikawi (Hassan Sherif)" width="420" height="520" />
+          <div class="portrait-badge">
+            <span>Mikawi</span>
+            <small>Hassan Sherif</small>
+          </div>
+        </div>
+        <ul class="stat-row">
+          <li><strong>’24</strong><span>Graduated</span></li>
+          <li><strong>15+</strong><span>Shipped projects</span></li>
+          <li><strong>AI · FS</strong><span>Focus</span></li>
+        </ul>
+      </aside>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about shell" id="about">
+      <div class="section-head">
+        <p class="eyebrow">About</p>
+        <h2>From mechatronics curiosity to software systems.</h2>
+      </div>
+      <div class="about-grid">
+        <p>
+          I’m a Computer Engineering graduate from the Arab Academy for Science,
+          Technology & Maritime Transport. I started in Mechatronics, then switched
+          once programming clicked — first real project was a terminal arcade game
+          in C with Minimax.
+        </p>
+        <p>
+          Today I build secure AI workflows, backend systems, mobile apps, and
+          automation tools. LLM/RAG products, MCP tooling, FastAPI, Supabase,
+          Flutter/Expo, and systems work in C/C++.
+        </p>
+        <p>
+          I like mapping the domain, designing the backend contract, building the
+          client workflow, locking the security boundaries, and validating with real usage.
+        </p>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section work shell" id="work">
+      <div class="section-head row">
+        <div>
+          <p class="eyebrow">Selected work</p>
+          <h2>Projects with a point of view.</h2>
+        </div>
+        <a class="text-link" href="https://github.com/Hassan220022" target="_blank" rel="noopener">
+          All on GitHub →
+        </a>
+      </div>
+
+      <div class="work-grid">
+        <article class="work-card work-card-lg">
+          <div class="work-card-top">
+            <span class="idx">01</span>
+            <span class="tag">AI · Web</span>
+          </div>
+          <h3>G2SCV</h3>
+          <p>AI-powered CV platform — FastAPI, RAG, Supabase, ATS scoring, and PDF generation from LinkedIn & GitHub data.</p>
+          <div class="tech">
+            <span>FastAPI</span><span>RAG</span><span>Supabase</span><span>Python</span>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <div class="work-card-top">
+            <span class="idx">02</span>
+            <span class="tag">SaaS · Mobile</span>
+          </div>
+          <h3>Game Spot</h3>
+          <p>Gaming venue booking platform with provider ops, payments, QR check-in, and analytics.</p>
+          <div class="tech">
+            <span>TypeScript</span><span>Mobile</span><span>Payments</span>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <div class="work-card-top">
+            <span class="idx">03</span>
+            <span class="tag">Graduation</span>
+          </div>
+          <h3>Flex Language</h3>
+          <p>Multi-syntax language (Python-like, C-like, Franco-Arabic) with AI error help, VS Code extension, and web IDE.</p>
+          <div class="tech">
+            <span>Python</span><span>Compiler</span><span>VS Code</span>
+          </div>
+          <a class="card-link" href="https://github.com/Flex-Language" target="_blank" rel="noopener">View repo →</a>
+        </article>
+
+        <article class="work-card">
+          <div class="work-card-top">
+            <span class="idx">04</span>
+            <span class="tag">Mobile · AR</span>
+          </div>
+          <h3>Optavista</h3>
+          <p>Eyewear e-commerce with AR try-on via LiDAR — catalog, cart, and self-hosted Node backend.</p>
+          <div class="tech">
+            <span>Flutter</span><span>AR</span><span>Node.js</span>
+          </div>
+          <a class="card-link" href="https://github.com/Hassan220022/OptiVista" target="_blank" rel="noopener">View repo →</a>
+        </article>
+
+        <article class="work-card">
+          <div class="work-card-top">
+            <span class="idx">05</span>
+            <span class="tag">Mobile</span>
+          </div>
+          <h3>Quran Mobile</h3>
+          <p>Flutter app for reading, bookmarks, audio, prayer times, search, and dark/light themes.</p>
+          <div class="tech">
+            <span>Flutter</span><span>Dart</span><span>Firebase</span>
+          </div>
+          <a class="card-link" href="https://github.com/Hassan220022/quran_moblie_app" target="_blank" rel="noopener">View repo →</a>
+        </article>
+
+        <article class="work-card">
+          <div class="work-card-top">
+            <span class="idx">06</span>
+            <span class="tag">AI · CV</span>
+          </div>
+          <h3>Weapon Detection</h3>
+          <p>YOLOv8 real-time weapon detection for surveillance — tuned for fewer false positives across conditions.</p>
+          <div class="tech">
+            <span>YOLOv8</span><span>Python</span><span>CV</span>
+          </div>
+          <a class="card-link" href="https://github.com/Hassan220022/weapon-detection-ai" target="_blank" rel="noopener">View repo →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section skills shell" id="skills">
+      <div class="section-head">
+        <p class="eyebrow">Capabilities</p>
+        <h2>Technical range, grounded in making.</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-block">
+          <span class="idx">01</span>
+          <h3>Languages & frameworks</h3>
+          <p>Python · TypeScript · JavaScript · Dart · C/C++ · Java · FastAPI · React · Flutter · Node.js</p>
+        </div>
+        <div class="skill-block">
+          <span class="idx">02</span>
+          <h3>AI & data</h3>
+          <p>RAG · LLM tooling · MCP · YOLO · PyTorch · TensorFlow · Supabase · Postgres · Redis</p>
+        </div>
+        <div class="skill-block">
+          <span class="idx">03</span>
+          <h3>Infra & delivery</h3>
+          <p>Docker · Linux · Nginx · GitHub Actions · Cloudflare · Firebase · Bash</p>
+        </div>
+        <div class="skill-block">
+          <span class="idx">04</span>
+          <h3>Product surfaces</h3>
+          <p>Full-stack SaaS · Mobile · Dashboards · APIs · Home automation · Systems / embedded</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section class="section journey shell" id="journey">
+      <div class="section-head">
+        <p class="eyebrow">Journey</p>
+        <h2>Where the work came from.</h2>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time>2024</time>
+          <div>
+            <h3>Graduation · Flex Language</h3>
+            <p>Shipped multi-syntax language + AI-assisted tooling. Graduated Computer Engineering at AASTMT.</p>
+          </div>
+        </li>
+        <li>
+          <time>2023</time>
+          <div>
+            <h3>Al-Ahram · Developer Intern</h3>
+            <p>Moved from networking into the dev team. Django sites, migration scripts, exposure to .NET and FastAPI. Also built YOLO weapon detection and pose-estimation research.</p>
+          </div>
+        </li>
+        <li>
+          <time>2022</time>
+          <div>
+            <h3>Inceptum Club · SNCS Lead</h3>
+            <p>Led student–industry bridging. AOI internship on chip/motherboard manufacturing. Academic systems in Java and SQL.</p>
+          </div>
+        </li>
+        <li>
+          <time>2021</time>
+          <div>
+            <h3>Embedded & smart home</h3>
+            <p>IMT embedded course. Motorized curtains and Wi-Fi switches on Home Assistant. Bioinformatics exploration alongside CE.</p>
+          </div>
+        </li>
+        <li>
+          <time>2020</time>
+          <div>
+            <h3>Switch to Computer Engineering</h3>
+            <p>Left Mechatronics track after the first C arcade game proved software was the path.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact shell" id="contact">
+      <div class="contact-panel">
+        <p class="eyebrow">Contact</p>
+        <h2>Let’s build something solid.</h2>
+        <p class="lede">
+          Open to roles, collaborations, and interesting problems in AI systems,
+          full-stack product, and secure automation.
+        </p>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="mailto:hassansherif122202@gmail.com">hassansherif122202@gmail.com</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/mikawi" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-ghost" href="https://github.com/Hassan220022" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer shell">
+    <p>© <span id="year"></span> Mikawi · Hassan Sherif</p>
+    <a href="#top">Back to top</a>
+  </footer>
+
+  <script src="./main.js"></script>
+</body>
 </html>
