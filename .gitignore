@@ -101,3 +101,10 @@ terraform.rc
 deploying_proxmox.sh
 
 terraform.tfvars
+
+# Portfolio Worker deploy (decoded binary assets are generated at deploy time)
+.wrangler/
+public/assets/hassan-mikawi.jpg
+public/assets/cv_mikawi.pdf
+.cloudflare-token
+.env*
