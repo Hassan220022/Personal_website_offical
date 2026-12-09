@@ -1,0 +1,9 @@
+name = "mikawi-portfolio"
+main = "worker.js"
+compatibility_date = "2025-04-01"
+workers_dev = false
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
