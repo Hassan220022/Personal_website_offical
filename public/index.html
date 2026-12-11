@@ -1,279 +1,1169 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hassan Sherif Mikawi, AI Engineer in Cairo</title>
-<meta name="description" content="Hassan Sherif Mikawi is an AI engineer in Cairo building Dingly, DFTR, G2SCV and secure LLM systems. See the work, the experience and how to get in touch.">
-<meta property="og:title" content="Hassan Sherif Mikawi, AI Engineer in Cairo">
-<meta property="og:description" content="AI engineer in Cairo building Dingly, DFTR, G2SCV and secure LLM systems.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://mikawi.org/">
-<meta property="og:image" content="https://mikawi.org/assets/hassan-mikawi.jpg">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"Where is Hassan Sherif Mikawi based?","acceptedAnswer":{"@type":"Answer","text":"Cairo, Egypt. He works on AI engineering roles in Egypt and remote roles workable from Egypt."}},
-{"@type":"Question","name":"What is Dingly?","acceptedAnswer":{"@type":"Answer","text":"Dingly is a cafe order status platform at dingly.win. Guests scan a QR code or tap an NFC tag, type their receipt number and follow their order on their phone. There are no buzzers. It works with Odoo 18 Point of Sale and Foodics is in review."}},
-{"@type":"Question","name":"What is DFTR?","acceptedAnswer":{"@type":"Answer","text":"DFTR is a store manager and point of sale platform at dftr.dev. The live point of sale is at pos.dftr.dev. It covers inventory, barcode checkout, customer credit, reports and offline mode."}},
-{"@type":"Question","name":"What is G2SCV?","acceptedAnswer":{"@type":"Answer","text":"G2SCV is an AI powered CV builder, now live as TailorJob at tailorjob.app. It turns GitHub, LinkedIn and uploaded resumes into tailored ATS friendly CVs with LaTeX and PDF rendering, RAG retrieval and ATS scoring."}},
-{"@type":"Question","name":"What is your current role?","acceptedAnswer":{"@type":"Answer","text":"Software Engineer at Orange Egypt on an AI assisted operations platform across 10,500 plus telecom sites, covering alarm monitoring, battery analysis and BDT validation."}},
-{"@type":"Question","name":"What is your education?","acceptedAnswer":{"@type":"Answer","text":"BSc in Electrical and Computer Engineering from AAST, 2020 to 2025, GPA 3.3 out of 4.00."}},
-{"@type":"Question","name":"How can I contact Hassan Sherif Mikawi?","acceptedAnswer":{"@type":"Answer","text":"By email at hassansherif122202@gmail.com, or through LinkedIn at linkedin.com/in/mikawi and GitHub at github.com/Hassan220022."}}
-]}
-</script>
-</head>
-<body>
-<a class="skip-link" href="#main">Skip to content</a>
-<header class="nav-wrap">
-  <nav class="nav" aria-label="Main navigation">
-    <a class="nav-brand" href="#top" aria-label="Back to top">
-      <img class="nav-avatar" src="/assets/hassan-mikawi.jpg" alt="Hassan Sherif Mikawi" width="32" height="32">
-      <span>Hassan Mikawi</span>
-    </a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
-      <span></span><span></span>
-    </button>
-    <ul class="nav-links" id="nav-links">
-      <li><a href="#work">Work</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#capabilities">Capabilities</a></li>
-      <li><a href="#faq">FAQ</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </nav>
-</header>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Hassan Sherif Mikawi is an AI engineer in Cairo building LLM and RAG systems, MCP tooling, secure backends, and live products including Dingly at dingly.win and DFTR at dftr.dev." />
+    <meta property="og:title" content="Hassan Sherif Mikawi | AI Engineer" />
+    <meta property="og:description" content="AI systems, secure backends, and products in production. Dingly, DFTR, G2SCV at tailorjob.app, OptiVista, Flex, and Game Spot." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/jpeg" sizes="200x200" href="/assets/hassan-mikawi.jpg" />
+    <link rel="apple-touch-icon" sizes="200x200" href="/assets/hassan-mikawi.jpg" />
+    <meta property="og:image" content="https://mikawi.org/assets/hero-cairo.webp" />
+    <title>Hassan Sherif Mikawi | AI Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #f6f7f5;
+        --surface: #eceeeb;
+        --raised: #ffffff;
+        --ink: #101613;
+        --muted: #46524b;
+        --faint: #6b776f;
+        --line: #d8ded9;
+        --accent: #0b6b4f;
+        --accent-ink: #ffffff;
+        --accent-soft: #e0efe7;
+        --signal: #d7f651;
+        --signal-ink: #16210a;
+        --dark: #0d1a14;
+        --dark-2: #15241c;
+        --dark-ink: #f2f6f2;
+        --dark-muted: #a7b8ad;
+        --dark-line: #2a3d33;
+        --good: #0b6b4f;
+        --good-soft: #e0efe7;
+        --nav-bg: rgba(246, 247, 245, 0.88);
+        --hero-from: #000000;
+        --hero-to: #666666;
+        --ease: cubic-bezier(0.22, 1, 0.36, 1);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0a100d;
+          --surface: #121a15;
+          --raised: #16211a;
+          --ink: #f2f6f2;
+          --muted: #b3c0b7;
+          --faint: #8fa197;
+          --line: #26352c;
+          --accent: #3ecf9b;
+          --accent-ink: #07130d;
+          --accent-soft: #143327;
+          --dark: #0d1a14;
+          --dark-2: #16241c;
+          --good: #3ecf9b;
+          --good-soft: #143327;
+          --nav-bg: rgba(10, 16, 13, 0.88);
+          --hero-from: #ffffff;
+          --hero-to: #9b9b9b;
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Manrope", system-ui, sans-serif;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+        overflow-x: hidden;
+      }
+      a { color: inherit; }
+      button { font-family: inherit; cursor: pointer; }
+      :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 8px; }
+      .skip {
+        position: fixed; top: 8px; left: 8px; z-index: 200;
+        background: var(--ink); color: var(--bg);
+        padding: 12px 16px; border-radius: 999px; text-decoration: none;
+        transform: translateY(-300%); transition: transform 300ms var(--ease);
+      }
+      .skip:focus { transform: translateY(0); }
 
-<main id="main">
-  <section class="hero" id="top" aria-labelledby="hero-heading">
-    <div class="hero-inner">
-      <img class="hero-photo" src="/assets/hassan-mikawi.jpg" alt="Hassan Sherif Mikawi, smiling, wearing a black shirt" width="112" height="112">
-      <p class="hero-pill">Available for AI engineering roles in Egypt and remote</p>
-      <h1 class="heading-1" id="hero-heading">AI engineer who ships<br>real products in Cairo</h1>
-      <p class="body-2 hero-sub">I build LLM and RAG systems, secure FastAPI backends and full stack products people use every day, from cafe order status at Dingly to retail point of sale at DFTR.</p>
-      <div class="hero-actions">
-        <a class="button-primary" href="mailto:hassansherif122202@gmail.com">Get in touch</a>
-        <a class="button-secondary" href="#work">View the work</a>
-        <a class="button-secondary" href="/assets/cv_mikawi.pdf" download>Download CV</a>
+      .heading-1 { font-size: 60px; line-height: 60px; font-weight: 700; letter-spacing: -0.03em; text-wrap: balance; margin: 0; }
+      .heading-2 { font-size: 48px; line-height: 48px; font-weight: 700; letter-spacing: -0.025em; text-wrap: balance; margin: 0; }
+      .heading-3 { font-size: 36px; line-height: 40px; font-weight: 700; letter-spacing: -0.02em; text-wrap: balance; margin: 0; }
+      .heading-5 { font-size: 24px; line-height: 32px; font-weight: 700; letter-spacing: -0.01em; margin: 0; }
+      .heading-6 { font-size: 20px; line-height: 28px; font-weight: 700; margin: 0; }
+      .title-2 { font-size: 18px; line-height: 28px; font-weight: 600; margin: 0; }
+      .title-3 { font-size: 16px; line-height: 24px; font-weight: 600; margin: 0; }
+      .body-3 { font-size: 16px; line-height: 24px; font-weight: 400; margin: 0; text-wrap: pretty; }
+      .body-5 { font-size: 14px; line-height: 20px; font-weight: 600; margin: 0; text-wrap: pretty; }
+      .body-6 { font-size: 14px; line-height: 20px; font-weight: 400; margin: 0; text-wrap: pretty; }
+      .button-md { font-size: 16px; line-height: 24px; font-weight: 700; }
+      .button-sm { font-size: 14px; line-height: 20px; font-weight: 700; }
+      .caption-3 { font-size: 12px; line-height: 16px; font-weight: 700; margin: 0; }
+      .caption-4 { font-size: 12px; line-height: 16px; font-weight: 600; margin: 0; }
+      .mono { font-family: "Geist Mono", ui-monospace, monospace; }
+      .muted { color: var(--muted); }
+
+      .wrap { width: min(1200px, calc(100% - 48px)); margin: 0 auto; }
+      section { scroll-margin-top: 88px; }
+
+      /* Index bar */
+      .nav {
+        position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+        background: var(--nav-bg); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+        border-bottom: 1px solid var(--line);
+      }
+      .nav-inner {
+        width: min(1200px, calc(100% - 48px)); margin: 0 auto;
+        display: flex; align-items: center; justify-content: space-between; gap: 16px;
+        min-height: 64px;
+      }
+      .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; min-height: 44px; }
+      .brand-photo { width: 36px; height: 36px; border-radius: 999px; flex: none; object-fit: cover; display: block; border: 1px solid var(--line); background: #fff; }
+      .brand small { display: block; color: var(--faint); font-size: 12px; line-height: 16px; font-weight: 600; }
+      .nav-links { display: flex; align-items: center; gap: 4px; }
+      .nav-links a {
+        text-decoration: none; color: var(--muted); padding: 12px; border-radius: 999px;
+        min-height: 44px; display: inline-flex; align-items: center; gap: 6px;
+        transition: color 300ms var(--ease), background 300ms var(--ease);
+      }
+      .nav-links a .idx { font-family: "Geist Mono", monospace; font-size: 12px; color: var(--accent); }
+      .nav-links a:hover, .nav-links a.current { color: var(--ink); background: var(--surface); }
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+        min-height: 44px; padding: 8px 12px; border-radius: 999px; border: 1px solid transparent;
+        text-decoration: none; transition: transform 300ms var(--ease), background 300ms var(--ease), color 300ms var(--ease), border-color 300ms var(--ease);
+      }
+      .btn:active { transform: scale(0.98); }
+      .btn-primary { background: var(--accent); color: var(--accent-ink); padding: 12px 24px; }
+      .btn-primary:hover { transform: translateY(-2px); }
+      .btn-ink { background: var(--ink); color: var(--bg); padding: 12px 24px; }
+      .btn-ink:hover { transform: translateY(-2px); }
+      .btn-ghost { background: transparent; color: var(--ink); border-color: var(--line); padding: 12px 24px; }
+      .btn-ghost:hover { background: var(--surface); transform: translateY(-2px); }
+      .btn-small { padding: 8px 16px; }
+      .menu-btn {
+        display: none; width: 44px; height: 44px; border: 1px solid var(--line);
+        background: transparent; border-radius: 999px; place-items: center; padding: 0; color: var(--ink);
+      }
+      .menu-lines { width: 20px; height: 14px; position: relative; display: block; }
+      .menu-lines span { position: absolute; left: 0; width: 20px; height: 2px; border-radius: 2px; background: var(--ink); transition: transform 500ms var(--ease), opacity 300ms var(--ease); }
+      .menu-lines span:nth-child(1) { top: 0; }
+      .menu-lines span:nth-child(2) { top: 6px; }
+      .menu-lines span:nth-child(3) { top: 12px; }
+      body.menu-open .menu-lines span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+      body.menu-open .menu-lines span:nth-child(2) { opacity: 0; }
+      body.menu-open .menu-lines span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+      .mobile-menu {
+        position: fixed; inset: 0; z-index: 90; padding: 96px 24px 32px;
+        background: var(--nav-bg); backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px);
+        display: none; flex-direction: column; gap: 8px;
+      }
+      body.menu-open .mobile-menu { display: flex; }
+      .mobile-menu a {
+        text-decoration: none; padding: 16px; border-radius: 16px; min-height: 56px;
+        display: flex; align-items: center; justify-content: space-between;
+        transition: background 300ms var(--ease);
+      }
+      .mobile-menu a:hover { background: var(--surface); }
+      @keyframes menu-link-in { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+      body.menu-open .mobile-menu a { animation: menu-link-in 500ms var(--ease) both; }
+      body.menu-open .mobile-menu a:nth-child(2) { animation-delay: 60ms; }
+      body.menu-open .mobile-menu a:nth-child(3) { animation-delay: 120ms; }
+      body.menu-open .mobile-menu a:nth-child(4) { animation-delay: 180ms; }
+      body.menu-open .mobile-menu a:nth-child(5) { animation-delay: 240ms; }
+      body.menu-open .mobile-menu a:nth-child(6) { animation-delay: 300ms; }
+      body.menu-open .mobile-menu a:nth-child(7) { animation-delay: 360ms; }
+      body.menu-open .mobile-menu a:nth-child(8) { animation-delay: 400ms; }
+
+      /* Hero */
+      .hero { padding: 128px 0 64px; position: relative; }
+      .hero-meta {
+        display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center;
+        padding-bottom: 24px; border-bottom: 1px solid var(--line); color: var(--muted);
+      }
+      .pill { display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
+      .dot { width: 8px; height: 8px; border-radius: 999px; background: var(--accent); flex: none; }
+      .hero-grid { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr); gap: 48px; align-items: start; padding-top: 48px; }
+      .hero h1 {
+        max-width: 680px;
+        background: linear-gradient(to right, var(--hero-from), var(--hero-to));
+        -webkit-background-clip: text; background-clip: text; color: transparent;
+      }
+      .hero-sub { max-width: 680px; margin-top: 24px; color: var(--muted); font-size: 18px; line-height: 28px; text-wrap: pretty; }
+      .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+      .hero-links { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 24px; border-top: 1px solid var(--line); padding-top: 16px; }
+      .hero-links a {
+        color: var(--muted); text-decoration: none; padding: 12px; min-height: 44px;
+        display: inline-flex; align-items: center; gap: 8px; border-radius: 999px;
+        transition: color 300ms var(--ease), background 300ms var(--ease);
+      }
+      .hero-links a:hover { color: var(--ink); background: var(--surface); }
+      .line-figure { margin-top: 40px; color: var(--accent); }
+      .line-figure svg { display: block; width: 100%; max-width: 520px; height: auto; }
+      .line-figure .fig-move { transition: transform 500ms var(--ease); will-change: transform; }
+
+      .hero-side { display: grid; gap: 16px; }
+      .id-card {
+        display: flex; gap: 16px; align-items: center;
+        background: var(--raised); border: 1px solid var(--line); border-radius: 24px; padding: 16px;
+      }
+      .portrait { width: 96px; height: 96px; border-radius: 16px; flex: none; object-fit: cover; display: block; background: #fff; }
+      .id-card .where { color: var(--muted); margin-top: 4px; }
+
+      /* Live receipt switcher */
+      .receipt { background: var(--dark); color: var(--dark-ink); border-radius: 24px; padding: 16px; border: 1px solid var(--dark-line); }
+      .receipt-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 4px 8px 12px; color: var(--dark-muted); }
+      .tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+      .tab {
+        min-height: 44px; padding: 8px 16px; border-radius: 999px;
+        border: 1px solid var(--dark-line); background: transparent; color: var(--dark-muted);
+        transition: background 300ms var(--ease), color 300ms var(--ease), transform 300ms var(--ease);
+      }
+      .tab:hover { color: var(--dark-ink); }
+      .tab:active { transform: scale(0.98); }
+      .tab[aria-selected="true"] { background: var(--signal); color: var(--signal-ink); border-color: var(--signal); }
+      .panel { display: none; padding: 20px 8px 8px; }
+      .panel.active { display: block; animation: panel-in 500ms var(--ease); }
+      @keyframes panel-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+      .panel-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+      .domain { color: var(--signal); text-decoration: none; padding: 12px 0; min-height: 44px; display: inline-flex; align-items: center; }
+      .domain:hover { text-decoration: underline; }
+      .ticket { margin-top: 16px; }
+      .ticket-row {
+        display: flex; justify-content: space-between; align-items: center; gap: 16px;
+        padding: 16px 0; border-top: 1px dashed var(--dark-line);
+      }
+      .ticket-row .label { color: var(--dark-muted); }
+      .badge { display: inline-flex; align-items: center; gap: 8px; padding: 4px 12px; border-radius: 999px; background: var(--signal); color: var(--signal-ink); white-space: nowrap; }
+      .badge-quiet { background: var(--dark-2); color: var(--dark-ink); border: 1px solid var(--dark-line); }
+      .bar-track { height: 8px; border-radius: 999px; background: var(--dark-line); overflow: hidden; margin-top: 8px; }
+      .bar-fill { height: 100%; border-radius: 999px; background: var(--signal); }
+      .pos-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding: 16px 0; border-top: 1px dashed var(--dark-line); }
+      .pos-item { border: 1px solid var(--dark-line); border-radius: 12px; padding: 16px; background: var(--dark-2); }
+      .pos-item span { display: block; color: var(--dark-muted); margin-top: 4px; }
+
+      /* Generated artwork */
+      .hero-art { margin: 48px 0 0; }
+      .art-frame { position: relative; overflow: hidden; border-radius: 28px; border: 1px solid var(--dark-line); background: var(--dark); }
+      .art-frame img { display: block; width: 100%; height: auto; }
+      .hero-art img { aspect-ratio: 21 / 9; object-fit: cover; object-position: 50% 42%; }
+      .art-chip {
+        position: absolute; left: 16px; bottom: 16px;
+        display: inline-flex; align-items: center; gap: 8px;
+        padding: 8px 12px; border-radius: 999px;
+        background: var(--signal); color: var(--signal-ink);
+      }
+      .art-caption {
+        display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px;
+        margin-top: 16px; color: var(--faint);
+      }
+      .product-visual { display: grid; gap: 16px; align-self: center; min-width: 0; }
+      .art-link { display: block; overflow: hidden; border-radius: 20px; border: 1px solid var(--line); background: var(--dark); }
+      .product-dark .art-link { border-color: var(--dark-line); }
+      .art-link img {
+        display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover;
+        transition: transform 700ms var(--ease);
+      }
+      .art-link:hover img { transform: scale(1.03); }
+      .work-art { margin: 0 0 24px; }
+      .work-art .art-link { border-radius: 28px; position: relative; }
+      .work-art img { aspect-ratio: 21 / 9; object-position: 50% 50%; }
+
+      .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 64px; }
+      .stat { border-top: 2px solid var(--ink); padding-top: 16px; }
+      .stat strong { display: block; font-family: "Geist Mono", monospace; font-size: 30px; line-height: 36px; font-weight: 600; letter-spacing: -0.02em; }
+      .stat span { display: block; margin-top: 4px; color: var(--muted); }
+
+      /* Sections */
+      .section { padding: 80px 0; }
+      .section-head { display: grid; grid-template-columns: 120px minmax(0, 680px); gap: 24px; margin-bottom: 48px; }
+      .section-idx { font-family: "Geist Mono", monospace; color: var(--accent); padding-top: 12px; }
+      .section-head p.lede { margin-top: 16px; color: var(--muted); font-size: 18px; line-height: 28px; text-wrap: pretty; }
+
+      .featured { display: grid; gap: 24px; }
+      .product { border-radius: 28px; padding: 48px; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: 48px; }
+      .product-dark { background: var(--dark); color: var(--dark-ink); border: 1px solid var(--dark-line); }
+      .product-light { background: var(--raised); border: 1px solid var(--line); }
+      .product-num { font-family: "Geist Mono", monospace; color: var(--accent); }
+      .product-dark .product-num { color: var(--signal); }
+      .product h3 { margin-top: 12px; }
+      .product-copy > p.body-3 { margin-top: 16px; }
+      .product-dark .product-copy > p.body-3 { color: var(--dark-muted); }
+      .product-light .product-copy > p.body-3 { color: var(--muted); }
+      .feature-list { list-style: none; margin: 24px 0 0; padding: 0; }
+      .feature-list li { display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: 12px; padding: 16px 0; border-top: 1px dashed var(--line); }
+      .product-dark .feature-list li { border-top-color: var(--dark-line); }
+      .tick { font-family: "Geist Mono", monospace; color: var(--accent); padding-top: 2px; }
+      .product-dark .tick { color: var(--signal); }
+      .role-line { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+      .chip { padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); background: transparent; }
+      .product-dark .chip { border-color: var(--dark-line); color: var(--dark-muted); }
+      .product-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; align-items: center; }
+      .btn-signal { background: var(--signal); color: var(--signal-ink); padding: 12px 24px; }
+      .btn-signal:hover { transform: translateY(-2px); }
+      .ticket-card { align-self: center; border-radius: 20px; padding: 24px; }
+      .product-dark .ticket-card { background: var(--dark-2); border: 1px solid var(--dark-line); }
+      .product-light .ticket-card { background: var(--bg); border: 1px solid var(--line); }
+      .ticket-card .ticket-row { border-top-color: var(--line); }
+      .product-dark .ticket-card .ticket-row { border-top-color: var(--dark-line); }
+      .ticket-card .ticket-row:first-child { border-top: 0; padding-top: 4px; }
+      .ticket-card .label { color: var(--muted); }
+      .product-dark .ticket-card .label { color: var(--dark-muted); }
+      .badge-soft { background: var(--accent-soft); color: var(--accent); }
+
+      .tagline { padding: 96px 0; }
+      .tagline .wrap { display: grid; grid-template-columns: 120px minmax(0, 680px); gap: 24px; }
+      .tagline .word { opacity: 0.28; transition: opacity 500ms var(--ease); }
+      .tagline .word.on { opacity: 1; }
+      .tagline .word.hot { color: var(--accent); }
+
+      /* Work ledger */
+      .ledger { border-top: 1px solid var(--line); }
+      .ledger-row {
+        display: grid; grid-template-columns: 64px minmax(0, 1fr) 140px; gap: 24px;
+        padding: 32px 16px; border-bottom: 1px solid var(--line); border-radius: 16px;
+        transition: background 300ms var(--ease);
+      }
+      .ledger-row:hover { background: var(--raised); }
+      .ledger-num { font-family: "Geist Mono", monospace; color: var(--accent); padding-top: 4px; }
+      .ledger-row p.body-3 { color: var(--muted); margin-top: 12px; max-width: 760px; }
+      .ledger-meta { text-align: right; display: grid; gap: 12px; justify-items: end; align-content: start; }
+      .year { color: var(--faint); white-space: nowrap; }
+      .card-link { color: var(--accent); text-decoration: none; padding: 12px 0; min-height: 44px; display: inline-flex; align-items: center; gap: 8px; }
+      .card-link:hover { text-decoration: underline; }
+      .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+
+      /* Experience */
+      .timeline { display: grid; }
+      .role { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 32px; padding: 32px 0; border-top: 1px solid var(--line); }
+      .role:last-child { border-bottom: 1px solid var(--line); }
+      .role-when { color: var(--faint); padding-top: 4px; }
+      .role ul { margin: 16px 0 0; padding-left: 20px; display: grid; gap: 8px; color: var(--muted); }
+      .role li { font-size: 16px; line-height: 24px; text-wrap: pretty; }
+      .role a { color: var(--accent); }
+
+      /* Capabilities */
+      .cap-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+      .cap { background: var(--raised); border: 1px solid var(--line); border-radius: 24px; padding: 32px; }
+      .cap .cap-num { font-family: "Geist Mono", monospace; color: var(--accent); }
+      .cap h3 { margin-top: 16px; }
+      .cap p { margin-top: 12px; color: var(--muted); }
+      .cap .items { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 8px; }
+      .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 24px; }
+      .step { border-top: 2px solid var(--ink); padding-top: 24px; }
+      .step-num { font-family: "Geist Mono", monospace; color: var(--accent); }
+      .step h3 { margin-top: 16px; }
+      .step p { margin-top: 12px; color: var(--muted); }
+
+      /* FAQ */
+      .faq-list { display: grid; border-top: 1px solid var(--line); }
+      .faq-item { border-bottom: 1px solid var(--line); }
+      .faq-item summary { cursor: pointer; list-style: none; padding: 24px 0; min-height: 44px; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+      .faq-item summary::-webkit-details-marker { display: none; }
+      .faq-item summary::after { content: "+"; color: var(--accent); font-size: 24px; line-height: 1; flex: none; }
+      .faq-item[open] summary::after { content: "\2212"; }
+      .faq-item p { color: var(--muted); padding-bottom: 24px; max-width: 680px; }
+      .faq-item a { color: var(--accent); }
+
+      /* Contact */
+      .contact { background: var(--dark); color: var(--dark-ink); border: 1px solid var(--dark-line); border-radius: 28px; padding: 64px 48px; }
+      .contact .contact-idx { font-family: "Geist Mono", monospace; color: var(--signal); }
+      .contact h2 { margin-top: 16px; max-width: 680px; }
+      .contact p.lede { max-width: 680px; margin-top: 16px; color: var(--dark-muted); font-size: 18px; line-height: 28px; text-wrap: pretty; }
+      .contact-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+      .btn-outline-light { background: transparent; color: var(--dark-ink); border-color: var(--dark-line); padding: 12px 24px; }
+      .btn-outline-light:hover { background: var(--dark-2); transform: translateY(-2px); }
+      .copy-note { min-height: 20px; margin-top: 16px; color: var(--signal); }
+
+      footer { padding: 48px 0 64px; }
+      .footer-grid { display: flex; justify-content: space-between; gap: 32px; flex-wrap: wrap; align-items: flex-start; }
+      .footer-links { display: flex; flex-wrap: wrap; gap: 4px; }
+      .footer-links a {
+        color: var(--muted); text-decoration: none; padding: 12px; min-height: 44px;
+        display: inline-flex; align-items: center; border-radius: 999px;
+        transition: color 300ms var(--ease), background 300ms var(--ease);
+      }
+      .footer-links a:hover { color: var(--ink); background: var(--surface); }
+
+      .reveal { transform: translateY(16px); transition: transform 700ms var(--ease); }
+      .reveal.in { transform: translateY(0); }
+
+      @media (max-width: 1024px) {
+        .nav-links a { padding: 12px 8px; }
+        .hero-grid { grid-template-columns: 1fr; }
+        .product { grid-template-columns: 1fr; gap: 32px; padding: 40px; }
+        .ledger-row { grid-template-columns: 48px minmax(0, 1fr); }
+        .ledger-meta { grid-column: 2; text-align: left; justify-items: start; }
+      }
+      @media (max-width: 760px) {
+        .wrap, .nav-inner { width: calc(100% - 32px); }
+        .nav-links, .nav .btn { display: none; }
+        .menu-btn { display: grid; }
+        .hero { padding: 104px 0 48px; }
+        .heading-1 { font-size: 36px; line-height: 40px; }
+        .heading-2 { font-size: 30px; line-height: 36px; }
+        .heading-3 { font-size: 24px; line-height: 32px; }
+        .section { padding: 64px 0; }
+        .section-head, .tagline .wrap { grid-template-columns: 1fr; gap: 12px; }
+        .section-idx { padding-top: 0; }
+        .tagline { padding: 64px 0; }
+        .product { padding: 32px 24px; }
+        .cap-grid, .steps { grid-template-columns: 1fr; }
+        .role { grid-template-columns: 1fr; gap: 12px; }
+        .contact { padding: 48px 24px; }
+        .stats { grid-template-columns: repeat(2, 1fr); }
+        .pos-grid { grid-template-columns: repeat(2, 1fr); }
+        .ticket-row { flex-wrap: wrap; }
+        .ledger-row { padding: 24px 8px; gap: 16px; }
+        .hero-art { margin-top: 32px; }
+        .hero-art img { aspect-ratio: 4 / 3; object-position: 30% 50%; }
+        .work-art img { aspect-ratio: 4 / 3; object-position: 62% 50%; }
+        .art-frame, .work-art .art-link { border-radius: 20px; }
+      }
+      @media (max-width: 480px) {
+        .hero-ctas .btn, .contact-actions .btn { flex: 1 1 auto; }
+        .id-card { flex-direction: column; align-items: flex-start; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .reveal { transform: none; transition: none; }
+        .tagline .word { opacity: 1; transition: none; }
+        .panel.active { animation: none; }
+        .mobile-menu a { animation: none !important; }
+        .line-figure .fig-move { transition: none; }
+        .art-link img { transition: none; }
+        .art-link:hover img { transform: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip button-sm" href="#main">Skip to content</a>
+
+    <header class="nav">
+      <div class="nav-inner">
+        <a class="brand" href="#top" aria-label="Hassan Sherif Mikawi, back to top">
+          <img class="brand-photo" src="/assets/hassan-mikawi.jpg" alt="" width="200" height="200" />
+          <span><span class="title-3">Mikawi</span><small>AI engineer · Cairo</small></span>
+        </a>
+        <nav class="nav-links" aria-label="Page sections">
+          <a class="button-sm" href="#products" data-nav="products"><span class="idx">01</span> Products</a>
+          <a class="button-sm" href="#work" data-nav="work"><span class="idx">02</span> Work</a>
+          <a class="button-sm" href="#experience" data-nav="experience"><span class="idx">03</span> Experience</a>
+          <a class="button-sm" href="#stack" data-nav="stack"><span class="idx">04</span> Stack</a>
+          <a class="button-sm" href="#faq" data-nav="faq"><span class="idx">05</span> FAQ</a>
+          <a class="button-sm" href="#contact" data-nav="contact"><span class="idx">06</span> Contact</a>
+        </nav>
+        <a class="btn btn-ink btn-small button-sm" href="mailto:hassansherif122202@gmail.com">Email me</a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span class="menu-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
       </div>
-      <p class="caption-2 hero-proof">Software Engineer at Orange Egypt. Cofounder at Game Spot. Builder of Dingly and DFTR.</p>
-      <div class="hero-links">
-        <a href="https://www.linkedin.com/in/mikawi" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://github.com/Hassan220022" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://dingly.win" target="_blank" rel="noopener">dingly.win</a>
-        <a href="https://dftr.dev" target="_blank" rel="noopener">dftr.dev</a>
+    </header>
+
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile sections">
+      <a class="heading-5" href="#products">Products <span aria-hidden="true">→</span></a>
+      <a class="heading-5" href="#work">Work <span aria-hidden="true">→</span></a>
+      <a class="heading-5" href="#experience">Experience <span aria-hidden="true">→</span></a>
+      <a class="heading-5" href="#stack">Stack <span aria-hidden="true">→</span></a>
+      <a class="heading-5" href="#faq">FAQ <span aria-hidden="true">→</span></a>
+      <a class="heading-5" href="#contact">Contact <span aria-hidden="true">→</span></a>
+      <a class="heading-5" href="/assets/cv_mikawi.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
+      <a class="heading-5" href="mailto:hassansherif122202@gmail.com">Email me <span aria-hidden="true">→</span></a>
+    </nav>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="wrap">
+          <div class="hero-meta">
+            <span class="pill caption-3"><span class="dot" aria-hidden="true"></span> Open to software engineering roles, mainly AI · Cairo, Egypt</span>
+            <span class="body-5 mono">dingly.win · dftr.dev · tailorjob.app</span>
+          </div>
+          <div class="hero-grid">
+            <div>
+              <h1 class="heading-1">Hassan Sherif Mikawi builds AI systems that survive production.</h1>
+              <p class="hero-sub">AI engineer working across LLM and RAG workflows, MCP tooling, and secure backend architecture. I ship the whole product, from the model call to the payment webhook, and I run live software for cafes, stores, and telecom teams.</p>
+              <div class="hero-ctas">
+                <a class="btn btn-primary button-md" href="#products">See the products</a>
+                <a class="btn btn-ghost button-md" href="mailto:hassansherif122202@gmail.com">Email Hassan</a>
+                <a class="btn btn-ghost button-md" href="/assets/cv_mikawi.pdf" download>Download CV</a>
+              </div>
+              <div class="hero-links">
+                <a class="button-sm" href="https://github.com/Hassan220022" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+                <a class="button-sm" href="https://www.linkedin.com/in/mikawi" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+                <a class="button-sm" href="https://dingly.win" target="_blank" rel="noopener">dingly.win <span aria-hidden="true">↗</span></a>
+                <a class="button-sm" href="https://dftr.dev" target="_blank" rel="noopener">dftr.dev <span aria-hidden="true">↗</span></a>
+                <a class="button-sm" href="https://tailorjob.app" target="_blank" rel="noopener">tailorjob.app <span aria-hidden="true">↗</span></a>
+              </div>
+              <div class="line-figure" aria-hidden="true">
+                <svg viewBox="0 0 520 150" fill="none" stroke="currentColor" stroke-width="1">
+                  <g class="fig-move" id="figMove">
+                    <path d="M10 130 L130 70 L250 130 L370 70 L510 130" opacity="0.45" />
+                    <path d="M10 130 L130 70 L250 130" opacity="0.8" />
+                    <circle cx="130" cy="70" r="26" />
+                    <circle cx="130" cy="70" r="14" opacity="0.6" />
+                    <circle cx="130" cy="70" r="3" fill="currentColor" />
+                    <path d="M250 130 L250 46 L370 70" />
+                    <rect x="226" y="22" width="48" height="24" rx="4" />
+                    <path d="M370 70 L370 118 M346 118 L394 118" opacity="0.8" />
+                    <circle cx="370" cy="70" r="5" fill="currentColor" />
+                    <path d="M430 44 a34 34 0 0 1 34 34 M418 30 a52 52 0 0 1 52 52" opacity="0.7" />
+                    <circle cx="430" cy="96" r="3" fill="currentColor" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="hero-side">
+              <div class="id-card">
+                <img class="portrait" src="/assets/hassan-mikawi.jpg" alt="Portrait of Hassan Sherif Mikawi" width="200" height="200" fetchpriority="high" />
+                <div>
+                  <p class="heading-6">Hassan Sherif Mikawi</p>
+                  <p class="body-6 where">Software Engineer at Orange Egypt. Cofounder of Dingly and Game Spot. Product engineer on DFTR.</p>
+                  <p class="caption-3 mono" style="margin-top: 8px; color: var(--accent);">CAIRO · EGYPT · REMOTE FRIENDLY</p>
+                </div>
+              </div>
+
+              <div class="receipt" aria-label="Live product preview">
+                <div class="receipt-top">
+                  <span class="caption-3 mono">LIVE NOW</span>
+                  <span class="caption-4 mono">3 products</span>
+                </div>
+                <div class="tabs" role="tablist" aria-label="Choose a product">
+                  <button class="tab button-sm" role="tab" id="tab-dingly" aria-controls="panel-dingly" aria-selected="true" type="button">Dingly</button>
+                  <button class="tab button-sm" role="tab" id="tab-dftr" aria-controls="panel-dftr" aria-selected="false" tabindex="-1" type="button">DFTR</button>
+                  <button class="tab button-sm" role="tab" id="tab-g2scv" aria-controls="panel-g2scv" aria-selected="false" tabindex="-1" type="button">G2SCV</button>
+                </div>
+
+                <div class="panel active" role="tabpanel" id="panel-dingly" aria-labelledby="tab-dingly">
+                  <div class="panel-head">
+                    <div>
+                      <h2 class="heading-5">Dingly</h2>
+                      <p class="body-6" style="color: var(--dark-muted); margin-top: 4px;">Digital pager for cafes and restaurants</p>
+                    </div>
+                    <a class="domain button-sm mono" href="https://dingly.win" target="_blank" rel="noopener">dingly.win ↗</a>
+                  </div>
+                  <div class="ticket">
+                    <div class="ticket-row">
+                      <div><p class="title-3">Order 42 is ready</p><p class="body-6 label">Guest notified on their phone</p></div>
+                      <span class="badge caption-3">Delivered</span>
+                    </div>
+                    <div class="ticket-row">
+                      <div><p class="title-3">Wallet pass added</p><p class="body-6 label">Apple Wallet and Google Wallet</p></div>
+                      <span class="badge badge-quiet caption-3">Live</span>
+                    </div>
+                    <div class="ticket-row">
+                      <div><p class="title-3">Private feedback inbox</p><p class="body-6 label">Low ratings alert the team first</p></div>
+                      <span class="badge badge-quiet caption-3">On</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="panel" role="tabpanel" id="panel-dftr" aria-labelledby="tab-dftr" hidden>
+                  <div class="panel-head">
+                    <div>
+                      <h2 class="heading-5">DFTR</h2>
+                      <p class="body-6" style="color: var(--dark-muted); margin-top: 4px;">Point of sale and store operations</p>
+                    </div>
+                    <a class="domain button-sm mono" href="https://dftr.dev" target="_blank" rel="noopener">dftr.dev ↗</a>
+                  </div>
+                  <div class="ticket">
+                    <div class="pos-grid">
+                      <div class="pos-item"><p class="title-3">Espresso</p><span class="body-6">Counter</span></div>
+                      <div class="pos-item"><p class="title-3">Croissant</p><span class="body-6">Bakery</span></div>
+                      <div class="pos-item"><p class="title-3">Table 7</p><span class="body-6">Floor</span></div>
+                    </div>
+                    <div class="ticket-row">
+                      <div><p class="title-3">Offline sale saved</p><p class="body-6 label">Syncs when the connection returns</p></div>
+                      <span class="badge caption-3">Synced</span>
+                    </div>
+                    <div class="ticket-row">
+                      <div><p class="title-3">Receipt printed</p><p class="body-6 label">Through the local print bridge</p></div>
+                      <span class="badge badge-quiet caption-3">Done</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="panel" role="tabpanel" id="panel-g2scv" aria-labelledby="tab-g2scv" hidden>
+                  <div class="panel-head">
+                    <div>
+                      <h2 class="heading-5">G2SCV</h2>
+                      <p class="body-6" style="color: var(--dark-muted); margin-top: 4px;">AI powered CV builder</p>
+                    </div>
+                    <a class="domain button-sm mono" href="https://tailorjob.app" target="_blank" rel="noopener">tailorjob.app ↗</a>
+                  </div>
+                  <div class="ticket">
+                    <div class="ticket-row" style="display: block;">
+                      <div style="display: flex; justify-content: space-between; gap: 16px;"><p class="title-3">ATS match</p><p class="title-3 mono">Strong</p></div>
+                      <div class="bar-track"><div class="bar-fill" style="width: 86%;"></div></div>
+                    </div>
+                    <div class="ticket-row">
+                      <div><p class="title-3">Sources ingested</p><p class="body-6 label">GitHub, LinkedIn, uploaded CV, job post</p></div>
+                      <span class="badge caption-3">Ready</span>
+                    </div>
+                    <div class="ticket-row">
+                      <div><p class="title-3">PDF rendered</p><p class="body-6 label">LaTeX pipeline with access control</p></div>
+                      <span class="badge badge-quiet caption-3">Done</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <figure class="hero-art reveal">
+            <div class="art-frame">
+              <img src="/assets/hero-cairo.webp" alt="Illustration of the Cairo skyline at night, with the Cairo Tower, telecom masts sending out signal arcs, cafe rooftops, and a bridge over the Nile, all linked by glowing circuit lines" width="2352" height="1008" fetchpriority="high" />
+              <span class="art-chip caption-3 mono"><span class="dot" aria-hidden="true" style="background: var(--signal-ink);"></span> Live in production</span>
+            </div>
+            <figcaption class="art-caption caption-3 mono">
+              <span>Cairo, Egypt</span>
+              <span>Telecom · Cafes · Stores · AI</span>
+            </figcaption>
+          </figure>
+
+          <div class="stats reveal">
+            <div class="stat"><strong>10,500+</strong><span class="body-6">Telecom sites supported at Orange Egypt</span></div>
+            <div class="stat"><strong>40%</strong><span class="body-6">Less manual effort for the operations team</span></div>
+            <div class="stat"><strong>3</strong><span class="body-6">Live products: Dingly, DFTR, and G2SCV at tailorjob.app</span></div>
+            <div class="stat"><strong>3.3</strong><span class="body-6">GPA, computer engineering at AAST</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="products">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <p class="section-idx caption-3">01 / Products</p>
+            <div>
+              <h2 class="heading-2">Two products, live and taking orders.</h2>
+              <p class="lede">Dingly and DFTR are the clearest proof of how I work. Real venues, real payments, real failure modes, handled in production.</p>
+            </div>
+          </div>
+
+          <div class="featured">
+            <article class="product product-dark reveal">
+              <div class="product-copy">
+                <p class="product-num caption-3">01 · dingly.win</p>
+                <h3 class="heading-3">Dingly</h3>
+                <p class="body-3">A digital pager for cafes, bakeries, and restaurants. Guests wait wherever they like and get called on their own phone when the order is ready. No buzzing plastic, no shouting names across the counter.</p>
+                <ul class="feature-list">
+                  <li><span class="tick" aria-hidden="true">✓</span><span class="body-3"><strong>Order ready alerts</strong> by wallet pass and message, in English and Arabic with full right to left layout.</span></li>
+                  <li><span class="tick" aria-hidden="true">✓</span><span class="body-3"><strong>Private feedback first.</strong> Low ratings land in a private inbox with a team alert, and every guest can still reach the public review page.</span></li>
+                  <li><span class="tick" aria-hidden="true">✓</span><span class="body-3"><strong>Standalone or connected.</strong> Runs on its own today, with a Foodics integration in review.</span></li>
+                  <li><span class="tick" aria-hidden="true">✓</span><span class="body-3"><strong>Shipped pricing.</strong> A free demo for one site, and Pro at 4,800 EGP per year.</span></li>
+                </ul>
+                <div class="role-line">
+                  <span class="chip caption-4">Cofounder</span>
+                  <span class="chip caption-4">Product engineering</span>
+                  <span class="chip caption-4">Payments and wallet passes</span>
+                </div>
+                <div class="product-actions">
+                  <a class="btn btn-signal button-md" href="https://dingly.win" target="_blank" rel="noopener">Visit dingly.win ↗</a>
+                </div>
+              </div>
+              <div class="product-visual">
+                <a class="art-link" href="https://dingly.win" target="_blank" rel="noopener" aria-label="Visit Dingly at dingly.win">
+                  <img src="/assets/dingly-cafe.webp" alt="Illustration of a cafe counter with an espresso machine and croissants, while a guest holds a phone showing a glowing order ready pass" width="1920" height="1280" loading="lazy" />
+                </a>
+              <div class="ticket-card" aria-hidden="true">
+                <div class="ticket-row">
+                  <div><p class="title-3">Order 128</p><p class="body-6 label">Flat white and a croissant</p></div>
+                  <span class="badge caption-3">Ready</span>
+                </div>
+                <div class="ticket-row">
+                  <div><p class="title-3">Guest pass</p><p class="body-6 label">Saved to wallet</p></div>
+                  <span class="badge badge-quiet caption-3">Active</span>
+                </div>
+                <div class="ticket-row">
+                  <div><p class="title-3">Feedback</p><p class="body-6 label">Private inbox, team alerted</p></div>
+                  <span class="badge badge-quiet caption-3">Handled</span>
+                </div>
+                <div class="ticket-row">
+                  <div><p class="title-3 mono">dingly.win</p><p class="body-6 label">Apps on iOS and Android</p></div>
+                  <span class="badge caption-3">Live</span>
+                </div>
+              </div>
+              </div>
+            </article>
+
+            <article class="product product-light reveal">
+              <div class="product-copy">
+                <p class="product-num caption-3">02 · dftr.dev</p>
+                <h3 class="heading-3">DFTR</h3>
+                <p class="body-3">Point of sale and store operations for retail and food venues. DFTR keeps selling when the internet drops, prints receipts through a local bridge, and gives owners one view across branches.</p>
+                <ul class="feature-list">
+                  <li><span class="tick" aria-hidden="true">✓</span><span class="body-3"><strong>Offline mode that holds.</strong> Sales continue without a connection and sync cleanly when it returns.</span></li>
+                  <li><span class="tick" aria-hidden="true">✓</span><span class="body-3"><strong>Floor, kitchen, and dispatch.</strong> Tables, reservations, orders, and kitchen flow in one system.</span></li>
+                  <li><span class="tick" aria-hidden="true">✓</span><span class="body-3"><strong>Printing that reports the truth.</strong> A paired local bridge handles receipts, with status the staff can trust.</span></li>
+                  <li><span class="tick" aria-hidden="true">✓</span><span class="body-3"><strong>Built for Egypt.</strong> Arabic and English receipts, branch aware roles, and permissions per staff member.</span></li>
+                </ul>
+                <div class="role-line">
+                  <span class="chip caption-4">Product engineering</span>
+                  <span class="chip caption-4">Offline sync</span>
+                  <span class="chip caption-4">Print bridge</span>
+                </div>
+                <div class="product-actions">
+                  <a class="btn btn-primary button-md" href="https://dftr.dev" target="_blank" rel="noopener">Visit dftr.dev ↗</a>
+                </div>
+              </div>
+              <div class="product-visual">
+                <a class="art-link" href="https://dftr.dev" target="_blank" rel="noopener" aria-label="Visit DFTR at dftr.dev">
+                  <img src="/assets/dftr-pos.webp" alt="Illustration of a restaurant counter with a point of sale terminal, a receipt printer with a long curling receipt, kitchen plates, and cafe tables" width="1920" height="1280" loading="lazy" />
+                </a>
+              <div class="ticket-card" aria-hidden="true">
+                <div class="ticket-row">
+                  <div><p class="title-3">Table 7</p><p class="body-6 label">Open order, kitchen fired</p></div>
+                  <span class="badge badge-soft caption-3">In service</span>
+                </div>
+                <div class="ticket-row">
+                  <div><p class="title-3">Offline queue</p><p class="body-6 label">Sales waiting to sync</p></div>
+                  <span class="badge badge-soft caption-3">Clear</span>
+                </div>
+                <div class="ticket-row">
+                  <div><p class="title-3">Receipt bridge</p><p class="body-6 label">Paired and printing</p></div>
+                  <span class="badge badge-soft caption-3">Online</span>
+                </div>
+                <div class="ticket-row">
+                  <div><p class="title-3 mono">dftr.dev</p><p class="body-6 label">POS live for venues</p></div>
+                  <span class="badge badge-soft caption-3">Live</span>
+                </div>
+              </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="tagline" id="tagline">
+        <div class="wrap">
+          <p class="section-idx caption-3">Note</p>
+          <p class="heading-3" id="taglineText">Good software earns trust in production, not in a demo. That is where I do my best work.</p>
+        </div>
+      </section>
+
+      <section class="section" id="work">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <p class="section-idx caption-3">02 / Work</p>
+            <div>
+              <h2 class="heading-2">More things I have built and run.</h2>
+              <p class="lede">AI products, marketplaces, and tools for Arabic speaking developers. Each one shipped to real users.</p>
+            </div>
+          </div>
+          <figure class="work-art reveal">
+            <a class="art-link" href="https://tailorjob.app" target="_blank" rel="noopener" aria-label="Visit G2SCV at tailorjob.app">
+              <img src="/assets/g2scv-cv.webp" alt="Illustration of scattered resume pages and profile cards flowing through a glowing AI node network into one clean, finished CV with a checkmark seal" width="1920" height="1280" loading="lazy" />
+              <span class="art-chip caption-3 mono">G2SCV · tailorjob.app ↗</span>
+            </a>
+          </figure>
+          <div class="ledger reveal">
+            <article class="ledger-row">
+              <p class="ledger-num caption-3">01</p>
+              <div>
+                <h3 class="heading-5">G2SCV</h3>
+                <p class="body-3">An AI powered CV builder that ingests GitHub, LinkedIn, an uploaded resume, and a job description, then generates a tailored ATS friendly CV. I built the parsing and OCR flow, RAG retrieval, ATS scoring, LaTeX and PDF rendering, credits, and monitoring, plus the security review that hardened webhooks, file access, and credit deduction.</p>
+                <div class="chips"><span class="chip caption-4">FastAPI</span><span class="chip caption-4">RAG</span><span class="chip caption-4">Supabase</span><span class="chip caption-4">Langfuse</span></div>
+              </div>
+              <div class="ledger-meta">
+                <span class="year caption-4 mono">2025 to now</span>
+                <a class="card-link button-sm" href="https://tailorjob.app" target="_blank" rel="noopener">tailorjob.app <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+            <article class="ledger-row">
+              <p class="ledger-num caption-3">02</p>
+              <div>
+                <h3 class="heading-5">Game Spot</h3>
+                <p class="body-3">A SaaS and mobile marketplace for discovering and booking real world gaming venues, which I cofounded. Booking, staff permissions, payments, wallet passes, provider tools, and admin workflows across the mobile app, provider portal, and backend.</p>
+                <div class="chips"><span class="chip caption-4">Expo</span><span class="chip caption-4">Next.js</span><span class="chip caption-4">Convex</span><span class="chip caption-4">Paymob</span></div>
+              </div>
+              <div class="ledger-meta"><span class="year caption-4 mono">2026 to now</span></div>
+            </article>
+            <article class="ledger-row">
+              <p class="ledger-num caption-3">03</p>
+              <div>
+                <h3 class="heading-5">OptiVista</h3>
+                <p class="body-3">An AR enhanced eyewear shopping platform. Customers browse frames and try them on with augmented reality, while sellers and admins run the catalogue from their own dashboards. I built the mobile app, the FastAPI service layer, and the Supabase backed auth, data, and storage behind it.</p>
+                <div class="chips"><span class="chip caption-4">Expo</span><span class="chip caption-4">AR try on</span><span class="chip caption-4">FastAPI</span><span class="chip caption-4">Supabase</span></div>
+              </div>
+              <div class="ledger-meta">
+                <span class="year caption-4 mono">2024 to now</span>
+                <a class="card-link button-sm" href="https://github.com/Hassan220022/OptiVista" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+            <article class="ledger-row">
+              <p class="ledger-num caption-3">04</p>
+              <div>
+                <h3 class="heading-5">Flex</h3>
+                <p class="body-3">My graduation project. An AI assisted programming language with English, Franco Arabic, and C style syntax, built to make coding more accessible to Arabic speaking beginners. A Python interpreter with lexer, parser, and AST evaluator, plus a web IDE, a VS Code extension, and an integrated chatbot.</p>
+                <div class="chips"><span class="chip caption-4">Python</span><span class="chip caption-4">Interpreter design</span><span class="chip caption-4">Web IDE</span></div>
+              </div>
+              <div class="ledger-meta">
+                <span class="year caption-4 mono">2024 to 2025</span>
+                <a class="card-link button-sm" href="https://github.com/orgs/Flex-Language/" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+            <article class="ledger-row">
+              <p class="ledger-num caption-3">05</p>
+              <div>
+                <h3 class="heading-5">Orange operations platform</h3>
+                <p class="body-3">An internal AI assisted platform for alarm monitoring, battery analysis, and testing workflows across more than 10,500 telecom sites. MCP enabled tools let AI assistants query structured operational data inside controlled boundaries, and the automation cut manual team effort and turnaround time by 40%.</p>
+                <div class="chips"><span class="chip caption-4">MCP tooling</span><span class="chip caption-4">Backend APIs</span><span class="chip caption-4">Dashboards</span></div>
+              </div>
+              <div class="ledger-meta">
+                <span class="year caption-4 mono">2026 to now</span>
+                <a class="card-link button-sm" href="https://github.com/orange-power-op" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="experience">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <p class="section-idx caption-3">03 / Experience</p>
+            <div><h2 class="heading-2">Where the work happens.</h2></div>
+          </div>
+          <div class="timeline reveal">
+            <div class="role">
+              <p class="role-when body-5 mono">Jan 2026 to now<br />Cairo, Egypt</p>
+              <div>
+                <h3 class="heading-5">Software Engineer, Orange Egypt</h3>
+                <p class="body-3 muted" style="margin-top: 8px;">Power and operations team.</p>
+                <ul>
+                  <li>Built the internal AI assisted operations platform for alarm monitoring, battery analysis, validation, and testing workflows.</li>
+                  <li>Shipped local data tools and MCP workflows with controlled access to alarm, site, photo, and backup time data.</li>
+                  <li>Reviewed AI and MCP security risks, from bearer token access and token leakage to permissive CORS and unsafe tool access.</li>
+                  <li>Designed backend APIs, scheduled jobs, notifications, and dashboards that cut manual effort by 40%.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="role">
+              <p class="role-when body-5 mono">Jan 2026 to now<br />Cairo, Egypt</p>
+              <div>
+                <h3 class="heading-5">Cofounder and Software Engineer, Game Spot</h3>
+                <ul>
+                  <li>Cofounded and engineered the marketplace across mobile app, provider portal, backend, payments, and operations.</li>
+                  <li>Built booking, staff management, payment, wallet pass, provider, and admin workflows.</li>
+                  <li>Designed role based provider operations covering staff permissions, venue management, booking states, and cancellation policy.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="role">
+              <p class="role-when body-5 mono">Live in 2026<br />Cairo, Egypt</p>
+              <div>
+                <h3 class="heading-5">Cofounder, Dingly</h3>
+                <p class="body-3 muted" style="margin-top: 8px;">Digital pager for cafes and restaurants, live at <a href="https://dingly.win" target="_blank" rel="noopener">dingly.win</a>.</p>
+                <ul>
+                  <li>Built the order ready flow guests follow on their own phone by QR and NFC, with Apple Wallet and Google Wallet passes.</li>
+                  <li>Shipped private feedback with team alerts, English and Arabic right to left layout, and standalone mode, with a Foodics integration in review.</li>
+                  <li>Launched pricing in production: a free demo for one site and Pro at 4,800 EGP per year.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="role">
+              <p class="role-when body-5 mono">Live in 2026<br />Cairo, Egypt</p>
+              <div>
+                <h3 class="heading-5">Product Engineer, DFTR</h3>
+                <p class="body-3 muted" style="margin-top: 8px;">Point of sale and store operations, live at <a href="https://dftr.dev" target="_blank" rel="noopener">dftr.dev</a>.</p>
+                <ul>
+                  <li>Built offline selling that syncs cleanly when the connection returns, across floor, kitchen, orders, and dispatch.</li>
+                  <li>Shipped the paired local print bridge for receipts, with status staff can trust.</li>
+                  <li>Delivered Arabic and English receipts, branch aware roles, and permissions per staff member for venues in Egypt.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="role">
+              <p class="role-when body-5 mono">2020 to 2025<br />Cairo, Egypt</p>
+              <div>
+                <h3 class="heading-5">B.Sc. Electrical and Computer Engineering, AAST</h3>
+                <p class="body-3 muted" style="margin-top: 8px;">Arab Academy for Science, Technology and Maritime Transport. GPA 3.3 out of 4.00. Graduation project: Flex, an AI assisted programming language for Arabic speaking beginners.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="stack">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <p class="section-idx caption-3">04 / Stack</p>
+            <div>
+              <h2 class="heading-2">The stack behind the shipping.</h2>
+              <p class="lede">Four areas I can own end to end, from first sketch to the on call fix.</p>
+            </div>
+          </div>
+          <div class="cap-grid reveal">
+            <div class="cap">
+              <p class="cap-num caption-3">A</p>
+              <h3 class="heading-6">AI systems</h3>
+              <p class="body-6">RAG pipelines, LLM routing, tool and function calling, and prompt observability with structured output you can validate before it renders.</p>
+              <div class="items"><span class="chip caption-4">RAG</span><span class="chip caption-4">MCP</span><span class="chip caption-4">Langfuse</span><span class="chip caption-4">Embeddings</span></div>
+            </div>
+            <div class="cap">
+              <p class="cap-num caption-3">B</p>
+              <h3 class="heading-6">Backend</h3>
+              <p class="body-6">FastAPI and TypeScript services, Postgres backed workflows, scheduled jobs, payment and webhook integrations, and production deployment.</p>
+              <div class="items"><span class="chip caption-4">FastAPI</span><span class="chip caption-4">TypeScript</span><span class="chip caption-4">Node.js</span><span class="chip caption-4">Supabase</span></div>
+            </div>
+            <div class="cap">
+              <p class="cap-num caption-3">C</p>
+              <h3 class="heading-6">Product</h3>
+              <p class="body-6">Mobile and web products people use daily, with payments, wallet passes, Arabic right to left support, and offline behavior that holds up.</p>
+              <div class="items"><span class="chip caption-4">Expo</span><span class="chip caption-4">Next.js</span><span class="chip caption-4">Paymob</span><span class="chip caption-4">Wallet passes</span></div>
+            </div>
+            <div class="cap">
+              <p class="cap-num caption-3">D</p>
+              <h3 class="heading-6">Security</h3>
+              <p class="body-6">Authorization and tenant isolation reviews, webhook signature verification, secret exposure hunting, and safe boundaries for AI tools and data.</p>
+              <div class="items"><span class="chip caption-4">AppSec reviews</span><span class="chip caption-4">Tenant isolation</span><span class="chip caption-4">Webhooks</span></div>
+            </div>
+          </div>
+
+          <div class="steps reveal">
+            <div class="step">
+              <p class="step-num caption-3">Step 01</p>
+              <h3 class="heading-6">Build the real thing</h3>
+              <p class="body-6">Working software against real data and real users, early. Dingly and DFTR both started as the smallest version a venue could actually run.</p>
+            </div>
+            <div class="step">
+              <p class="step-num caption-3">Step 02</p>
+              <h3 class="heading-6">Harden the boundaries</h3>
+              <p class="body-6">Auth, tenant isolation, webhook verification, and AI tool access get reviewed before they become incidents, not after.</p>
+            </div>
+            <div class="step">
+              <p class="step-num caption-3">Step 03</p>
+              <h3 class="heading-6">Ship and stay close</h3>
+              <p class="body-6">Deploy, monitor, and fix in production. The feedback loop from live venues and live teams is where the product gets good.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="faq">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <p class="section-idx caption-3">05 / FAQ</p>
+            <div><h2 class="heading-2">Questions, answered plainly.</h2></div>
+          </div>
+          <div class="faq-list reveal">
+            <details class="faq-item">
+              <summary class="title-2">Where are you based?</summary>
+              <p class="body-3">Cairo, Egypt. I work comfortably across time zones with remote teams.</p>
+            </details>
+            <details class="faq-item">
+              <summary class="title-2">What roles are you looking for?</summary>
+              <p class="body-3">Software engineering roles in general, with AI engineering as my main focus. In Egypt, and remote roles workable from Egypt, where LLM systems and secure backends have to hold up in production.</p>
+            </details>
+            <details class="faq-item">
+              <summary class="title-2">What is Dingly?</summary>
+              <p class="body-3">A digital pager for cafes and restaurants at <a href="https://dingly.win" target="_blank" rel="noopener">dingly.win</a>. Guests follow their order on their own phone by QR and NFC, with wallet passes and private feedback, and no buzzers.</p>
+            </details>
+            <details class="faq-item">
+              <summary class="title-2">What is DFTR?</summary>
+              <p class="body-3">A point of sale and store operations platform at <a href="https://dftr.dev" target="_blank" rel="noopener">dftr.dev</a>, with offline selling, floor and kitchen flow, receipt printing through a local bridge, and Arabic and English support.</p>
+            </details>
+            <details class="faq-item">
+              <summary class="title-2">What is your current role?</summary>
+              <p class="body-3">Software Engineer at Orange Egypt, building an AI assisted operations platform across more than 10,500 telecom sites, cutting manual team effort by 40%.</p>
+            </details>
+            <details class="faq-item">
+              <summary class="title-2">What is G2SCV?</summary>
+              <p class="body-3">An AI powered CV builder that turns GitHub, LinkedIn, and uploaded resumes into tailored ATS friendly CVs. It is live at <a href="https://tailorjob.app" target="_blank" rel="noopener">tailorjob.app</a>.</p>
+            </details>
+            <details class="faq-item">
+              <summary class="title-2">What else have you built?</summary>
+              <p class="body-3">OptiVista, an AR eyewear shopping platform on <a href="https://github.com/Hassan220022/OptiVista" target="_blank" rel="noopener">GitHub</a>, and <a href="https://github.com/orgs/Flex-Language/" target="_blank" rel="noopener">Flex</a>, my AI assisted programming language for Arabic speaking beginners. Game Spot is in the work section above.</p>
+            </details>
+            <details class="faq-item">
+              <summary class="title-2">What is your education?</summary>
+              <p class="body-3">B.Sc. in Electrical and Computer Engineering from AAST, 2020 to 2025, with a GPA of 3.3 out of 4.00.</p>
+            </details>
+            <details class="faq-item">
+              <summary class="title-2">How can I contact you, or get your CV?</summary>
+              <p class="body-3">Email <a href="mailto:hassansherif122202@gmail.com">hassansherif122202@gmail.com</a>, or reach me on <a href="https://www.linkedin.com/in/mikawi" target="_blank" rel="noopener">LinkedIn</a> and <a href="https://github.com/Hassan220022" target="_blank" rel="noopener">GitHub</a>. You can also <a href="/assets/cv_mikawi.pdf" download>download my CV</a>.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="wrap">
+          <div class="contact reveal">
+            <p class="contact-idx caption-3">06 / Contact</p>
+            <h2 class="heading-2">Building something with AI in it?</h2>
+            <p class="lede">I am open to software engineering roles in general, mainly AI engineering, and product work where the system has to hold up in production. Based in Cairo, comfortable working across time zones.</p>
+            <div class="contact-actions">
+              <a class="btn btn-signal button-md" href="mailto:hassansherif122202@gmail.com">Email Hassan</a>
+              <button class="btn btn-outline-light button-md" id="copyEmail" type="button">Copy email address</button>
+              <a class="btn btn-outline-light button-md" href="/assets/cv_mikawi.pdf" download>Download CV</a>
+            </div>
+            <p class="copy-note body-5" id="copyNote" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap footer-grid">
+        <div>
+          <p class="title-3">Hassan Sherif Mikawi</p>
+          <p class="body-6 muted" style="margin-top: 8px;">AI engineer in Cairo. Builder of Dingly and DFTR.</p>
+        </div>
+        <nav class="footer-links" aria-label="External links">
+          <a class="button-sm" href="https://dingly.win" target="_blank" rel="noopener">dingly.win ↗</a>
+          <a class="button-sm" href="https://dftr.dev" target="_blank" rel="noopener">dftr.dev ↗</a>
+          <a class="button-sm" href="https://github.com/Hassan220022" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="button-sm" href="https://www.linkedin.com/in/mikawi" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="button-sm" href="https://tailorjob.app" target="_blank" rel="noopener">tailorjob.app ↗</a>
+          <a class="button-sm" href="/assets/cv_mikawi.pdf" download>Download CV</a>
+          <a class="button-sm" href="mailto:hassansherif122202@gmail.com">Email</a>
+        </nav>
       </div>
-    </div>
-  </section>
+    </footer>
 
-  <section class="tagline" aria-label="Tagline">
-    <p class="tagline-text" id="tagline-text">I build AI systems that work in production, with the security and the operations to back them up.</p>
-  </section>
+    <script>
+      (function () {
+        var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  <section class="section reveal" id="work" aria-labelledby="work-heading">
-    <div class="container">
-      <h2 class="heading-2" id="work-heading">Selected work</h2>
-      <p class="body-3 section-intro">Products I built and shipped, with the live links where a public site exists.</p>
-      <div class="cards">
+        var menuBtn = document.getElementById("menuBtn");
+        var mobileMenu = document.getElementById("mobileMenu");
+        function setMenu(open) {
+          document.body.classList.toggle("menu-open", open);
+          menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+          menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+          document.body.style.overflow = open ? "hidden" : "";
+        }
+        menuBtn.addEventListener("click", function () {
+          setMenu(!document.body.classList.contains("menu-open"));
+        });
+        mobileMenu.addEventListener("click", function (e) {
+          if (e.target.closest("a")) setMenu(false);
+        });
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape") setMenu(false);
+        });
 
-        <article class="card">
-          <p class="caption-3 card-eyebrow">Cofounder, live product</p>
-          <h3 class="title-1">Dingly</h3>
-          <p class="body-3">Cafe order status without buzzers. Guests scan a QR code or tap an NFC tag, type their receipt number and follow their order on their phone. One tap at the till marks the order ready. Works with Odoo 18 Point of Sale, and Foodics is in review.</p>
-          <p class="body-6 card-meta">Free Demo and Pro at 4,800 EGP per year</p>
-          <a class="card-link" href="https://dingly.win" target="_blank" rel="noopener">Visit dingly.win</a>
-        </article>
+        var tabs = Array.prototype.slice.call(document.querySelectorAll(".tab"));
+        function selectTab(tab, focus) {
+          tabs.forEach(function (t) {
+            var selected = t === tab;
+            t.setAttribute("aria-selected", selected ? "true" : "false");
+            t.tabIndex = selected ? 0 : -1;
+            var panel = document.getElementById(t.getAttribute("aria-controls"));
+            panel.classList.toggle("active", selected);
+            panel.hidden = !selected;
+          });
+          if (focus) tab.focus();
+        }
+        tabs.forEach(function (tab, i) {
+          tab.addEventListener("click", function () { selectTab(tab, false); });
+          tab.addEventListener("keydown", function (e) {
+            var next = null;
+            if (e.key === "ArrowRight") next = tabs[(i + 1) % tabs.length];
+            if (e.key === "ArrowLeft") next = tabs[(i - 1 + tabs.length) % tabs.length];
+            if (next) { e.preventDefault(); selectTab(next, true); }
+          });
+        });
 
-        <article class="card">
-          <p class="caption-3 card-eyebrow">Product engineering, live product</p>
-          <h3 class="title-1">DFTR</h3>
-          <p class="body-3">Store manager and point of sale for shops in Egypt. Inventory, barcode checkout, customer and trader credit, financial reports, vault and treasury, with offline mode and receipt printing.</p>
-          <p class="body-6 card-meta">Live point of sale at pos.dftr.dev</p>
-          <a class="card-link" href="https://dftr.dev" target="_blank" rel="noopener">Visit dftr.dev</a>
-          <a class="card-link" href="https://pos.dftr.dev" target="_blank" rel="noopener">Open the live POS</a>
-        </article>
+        var revealEls = document.querySelectorAll(".reveal");
+        if (reduced || !("IntersectionObserver" in window)) {
+          revealEls.forEach(function (el) { el.classList.add("in"); });
+        } else {
+          var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("in");
+                io.unobserve(entry.target);
+              }
+            });
+          }, { threshold: 0.12 });
+          revealEls.forEach(function (el) { io.observe(el); });
+        }
 
-        <article class="card">
-          <p class="caption-3 card-eyebrow">Live product</p>
-          <h3 class="title-1">G2SCV, now TailorJob</h3>
-          <p class="body-3">Now live as TailorJob. AI powered CV builder. It ingests GitHub, LinkedIn and uploaded resumes, then generates tailored ATS friendly CVs with LaTeX and PDF rendering, RAG retrieval, ATS scoring, credits and monitoring. Security reviews covered unsigned webhooks, unscoped file access and sensitive log redaction.</p>
-          <a class="card-link" href="https://tailorjob.app" target="_blank" rel="noopener">Visit tailorjob.app</a>
-        </article>
+        var navLinks = document.querySelectorAll("[data-nav]");
+        if ("IntersectionObserver" in window) {
+          var navIo = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                navLinks.forEach(function (link) {
+                  link.classList.toggle("current", link.getAttribute("data-nav") === entry.target.id);
+                });
+              }
+            });
+          }, { rootMargin: "-40% 0px -55% 0px" });
+          ["products", "work", "experience", "stack", "faq", "contact"].forEach(function (id) {
+            var el = document.getElementById(id);
+            if (el) navIo.observe(el);
+          });
+        }
 
-        <article class="card">
-          <p class="caption-3 card-eyebrow">Cofounder, live product</p>
-          <h3 class="title-1">Game Spot</h3>
-          <p class="body-3">SaaS and mobile marketplace to discover and book real gaming venues. Booking, staff management, payment, wallet pass, provider and admin workflows, with role based provider operations and cancellation and no show policies.</p>
-          <p class="body-6 card-meta">Expo and React Native, Next.js, Convex, Cloudflare, Railway, Paymob, Apple Wallet</p>
-        </article>
+        var tagline = document.getElementById("taglineText");
+        var words = tagline.textContent.trim().split(/\s+/);
+        tagline.textContent = "";
+        var wordEls = words.map(function (word) {
+          var span = document.createElement("span");
+          span.className = "word" + (word === "production," ? " hot" : "");
+          span.textContent = word;
+          tagline.appendChild(span);
+          tagline.appendChild(document.createTextNode(" "));
+          return span;
+        });
+        if (reduced) {
+          wordEls.forEach(function (el) { el.classList.add("on"); });
+        } else {
+          var ticking = false;
+          function updateTagline() {
+            ticking = false;
+            var rect = tagline.getBoundingClientRect();
+            var vh = window.innerHeight || document.documentElement.clientHeight;
+            var start = vh * 0.85;
+            var end = vh * 0.35;
+            var progress = (start - rect.top) / (start - end);
+            progress = Math.max(0, Math.min(1, progress));
+            var active = Math.round(progress * wordEls.length);
+            wordEls.forEach(function (el, i) {
+              el.classList.toggle("on", i < active);
+            });
+          }
+          window.addEventListener("scroll", function () {
+            if (!ticking) {
+              ticking = true;
+              window.requestAnimationFrame(updateTagline);
+            }
+          }, { passive: true });
+          updateTagline();
+        }
 
+        /* Hairline style figure follows the pointer */
+        var fig = document.getElementById("figMove");
+        if (fig && !reduced && window.matchMedia("(pointer: fine)").matches) {
+          var figTicking = false;
+          var lastX = 0, lastY = 0;
+          document.addEventListener("pointermove", function (e) {
+            lastX = (e.clientX / window.innerWidth - 0.5) * 14;
+            lastY = (e.clientY / window.innerHeight - 0.5) * 8;
+            if (!figTicking) {
+              figTicking = true;
+              window.requestAnimationFrame(function () {
+                figTicking = false;
+                fig.style.transform = "translate(" + lastX.toFixed(1) + "px," + lastY.toFixed(1) + "px)";
+              });
+            }
+          }, { passive: true });
+        }
 
-        <article class="card">
-          <p class="caption-3 card-eyebrow">Private repo</p>
-          <h3 class="title-1">OptiVista</h3>
-          <p class="body-3">AR virtual eyewear try on ecommerce. Shoppers try frames on their face before they buy. Rebuilt with Expo and Node.js only, with camera and 2D overlay in Expo Go and face aware 3D in a dev build. Face data stays on device.</p>
-          <p class="body-6 card-meta">Expo, Node.js, FastAPI, Prisma, Supabase</p>
-        </article>
-
-        <article class="card">
-          <p class="caption-3 card-eyebrow">Graduation project</p>
-          <h3 class="title-1">Flex</h3>
-          <p class="body-3">AI assisted programming language with multi syntax support across English, Franco Arabic and C style syntax, to make coding more accessible to Arabic speaking beginners. Python interpreter with lexer, parser and AST evaluator, web IDE, VS Code extension and an integrated chatbot.</p>
-          <p class="body-6 card-meta">Jan 2024 to Jul 2025</p>
-          <a class="card-link" href="https://github.com/orgs/Flex-Language/" target="_blank" rel="noopener">Visit the Flex Language org</a>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <section class="section reveal" id="experience" aria-labelledby="experience-heading">
-    <div class="container">
-      <h2 class="heading-2" id="experience-heading">Experience</h2>
-      <div class="timeline">
-        <article class="job">
-          <h3 class="title-1">Software Engineer, Power and Operation Team</h3>
-          <p class="caption-1">Orange Egypt, Cairo, Jan 2026 to Present</p>
-          <p class="body-3">Built an internal AI assisted operations platform for alarm monitoring, battery analysis, BDT validation and testing workflows across 10,500 plus telecom sites in Egypt. Local data tools and MCP enabled workflows let AI assistants query structured operational data while keeping alarm, site, photo and backup time data under controlled application boundaries. Reduced manual team effort and turnaround time by 40%.</p>
-          <a class="card-link" href="https://github.com/orange-power-op" target="_blank" rel="noopener">View the Orange operations org on GitHub</a>
-        </article>
-        <article class="job">
-          <h3 class="title-1">Cofounder and Software Engineer</h3>
-          <p class="caption-1">Game Spot, Cairo, Jan 2026 to Present</p>
-          <p class="body-3">Co founded and engineered a SaaS and mobile marketplace for discovering and booking real gaming venues, including the mobile app, provider portal, backend, payments and operations workflows.</p>
-        </article>
-        <article class="job">
-          <h3 class="title-1">Cofounder</h3>
-          <p class="caption-1">Dingly, ongoing product</p>
-          <p class="body-3">Cofounder of Dingly for Software Solutions, building the cafe order status platform at dingly.win, including the Odoo 18 Point of Sale pager, live order rail and stamp card.</p>
-        </article>
-        <article class="job">
-          <h3 class="title-1">Product engineering</h3>
-          <p class="caption-1">DFTR, ongoing product</p>
-          <p class="body-3">Product engineering on DFTR, the store manager and point of sale at dftr.dev, with the live point of sale at pos.dftr.dev. Work covers the till, inventory, offline sales sync and print workflows.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section reveal" id="capabilities" aria-labelledby="capabilities-heading">
-    <div class="container">
-      <h2 class="heading-2" id="capabilities-heading">What I build</h2>
-      <div class="benefits">
-        <article class="benefit">
-          <h3 class="title-2">AI systems with guardrails</h3>
-          <p class="body-3">RAG pipelines, vector embeddings, LLM routing, tool and function calling, MCP servers and Langfuse prompt observability, with structured JSON generation and schema validation before rendering.</p>
-        </article>
-        <article class="benefit">
-          <h3 class="title-2">Secure by design</h3>
-          <p class="body-3">Auth and authorisation reviews, endpoint access control, CORS hardening, webhook signature verification, tenant isolation, service role database access and secret exposure checks.</p>
-        </article>
-        <article class="benefit">
-          <h3 class="title-2">Backends that hold up in production</h3>
-          <p class="body-3">FastAPI services, Supabase, database backed workflows, scheduled jobs, SMTP notifications, monitoring and deployment, with CI and router contract coverage.</p>
-        </article>
-        <article class="benefit">
-          <h3 class="title-2">Backend to mobile</h3>
-          <p class="body-3">FastAPI, Python, TypeScript, Node.js, Next.js, Expo and React Native across web, mobile and point of sale, with payments and wallet passes where the product needs them.</p>
-        </article>
-      </div>
-      <p class="body-3">Education: BSc in Electrical and Computer Engineering, AAST, 2020 to 2025, GPA 3.3 out of 4.00. Based in Cairo, Egypt. Available to start in 20 days.</p>
-    </div>
-  </section>
-
-  <section class="section reveal" aria-labelledby="how-heading">
-    <div class="container">
-      <h2 class="heading-2" id="how-heading">How to work with me</h2>
-      <ol class="steps">
-        <li>
-          <p class="title-2">Explore the work</p>
-          <p class="body-3">Start with Dingly and DFTR, then G2SCV, Game Spot and Flex.</p>
-        </li>
-        <li>
-          <p class="title-2">Check the experience</p>
-          <p class="body-3">Orange Egypt, Game Spot, Dingly and DFTR, plus the education and capabilities above.</p>
-        </li>
-        <li>
-          <p class="title-2">Get in touch</p>
-          <p class="body-3">Email me with the role or the project, and I will reply with the next step.</p>
-        </li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="section reveal" id="faq" aria-labelledby="faq-heading">
-    <div class="container">
-      <h2 class="heading-2" id="faq-heading">FAQ</h2>
-      <div class="faq-list">
-        <details>
-          <summary class="title-3">Where are you based?</summary>
-          <p class="body-3">Cairo, Egypt. I work on AI engineering roles in Egypt and remote roles workable from Egypt.</p>
-        </details>
-        <details>
-          <summary class="title-3">What is Dingly?</summary>
-          <p class="body-3">Dingly is a cafe order status platform at dingly.win. Guests scan a QR code or tap an NFC tag, type their receipt number and follow their order on their phone. There are no buzzers. It works with Odoo 18 Point of Sale, and Foodics is in review. Plans are Free Demo and Pro at 4,800 EGP per year.</p>
-        </details>
-        <details>
-          <summary class="title-3">What is DFTR?</summary>
-          <p class="body-3">DFTR is a store manager and point of sale platform at dftr.dev. The live point of sale is at pos.dftr.dev. It covers inventory, barcode checkout, customer credit, reports and offline mode.</p>
-        </details>
-        <details>
-          <summary class="title-3">What is G2SCV?</summary>
-          <p class="body-3">G2SCV is an AI powered CV builder, now live as TailorJob at tailorjob.app. It turns GitHub, LinkedIn and uploaded resumes into tailored ATS friendly CVs.</p>
-        </details>
-        <details>
-          <summary class="title-3">What is your current role?</summary>
-          <p class="body-3">Software Engineer at Orange Egypt, on an AI assisted operations platform across 10,500 plus telecom sites, covering alarm monitoring, battery analysis and BDT validation.</p>
-        </details>
-        <details>
-          <summary class="title-3">What is your education?</summary>
-          <p class="body-3">BSc in Electrical and Computer Engineering from AAST, 2020 to 2025, GPA 3.3 out of 4.00.</p>
-        </details>
-        <details>
-          <summary class="title-3">Can I download your CV?</summary>
-          <p class="body-3">Yes. Use the Download CV button in the hero, or the link in the contact section below.</p>
-        </details>
-        <details>
-          <summary class="title-3">How can I contact you?</summary>
-          <p class="body-3">By email at hassansherif122202@gmail.com, or through LinkedIn at linkedin.com/in/mikawi and GitHub at github.com/Hassan220022.</p>
-        </details>
-      </div>
-    </div>
-  </section>
-
-  <section class="section reveal final-cta" id="contact" aria-labelledby="contact-heading">
-    <div class="container">
-      <h2 class="heading-2" id="contact-heading">Get in touch</h2>
-      <p class="body-2">Hiring for an AI engineering role, or building a product that needs one? Email me and tell me about it.</p>
-      <div class="hero-actions">
-        <a class="button-primary" href="mailto:hassansherif122202@gmail.com">Get in touch</a>
-        <a class="button-secondary" href="/assets/cv_mikawi.pdf" download>Download CV</a>
-      </div>
-      <p class="body-3 contact-lines">
-        <a href="mailto:hassansherif122202@gmail.com">hassansherif122202@gmail.com</a><br>
-        <a href="https://www.linkedin.com/in/mikawi" target="_blank" rel="noopener">linkedin.com/in/mikawi</a><br>
-        <a href="https://github.com/Hassan220022" target="_blank" rel="noopener">github.com/Hassan220022</a>
-      </p>
-    </div>
-  </section>
-</main>
-
-<footer class="footer">
-  <div class="container footer-inner">
-    <p class="caption-2">Hassan Sherif Mikawi, AI Engineer in Cairo, Egypt</p>
-    <p class="caption-2 footer-links">
-      <a href="https://dingly.win" target="_blank" rel="noopener">dingly.win</a>
-      <a href="https://dftr.dev" target="_blank" rel="noopener">dftr.dev</a>
-      <a href="https://github.com/Hassan220022" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://www.linkedin.com/in/mikawi" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://mikawi.org">mikawi.org</a>
-    </p>
-  </div>
-</footer>
-<script src="/script.js"></script>
-</body>
+        var copyBtn = document.getElementById("copyEmail");
+        var copyNote = document.getElementById("copyNote");
+        copyBtn.addEventListener("click", function () {
+          var email = "hassansherif122202@gmail.com";
+          function done() { copyNote.textContent = "Copied " + email; }
+          function fail() { copyNote.textContent = "Copy did not work. The address is " + email; }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(email).then(done, fail);
+          } else {
+            fail();
+          }
+        });
+      })();
+    </script>
+  </body>
 </html>
